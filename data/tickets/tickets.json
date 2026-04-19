@@ -1,0 +1,202 @@
+[
+  {
+    "id": "ticket_001",
+    "question": "I'm getting a 422 Unprocessable Entity error when submitting my form.",
+    "resolution": "Check the request payload to ensure it matches the expected Pydantic model."
+  },
+  {
+    "id": "ticket_002",
+    "question": "I'm having trouble with dependency injection in my FastAPI app.",
+    "resolution": "Ensure that you are using the correct dependency injection syntax and that the dependencies are defined properly."
+  },
+  {
+    "id": "ticket_003",
+    "question": "How do I set up OAuth2 and JWT authentication for my API?",
+    "resolution": "Refer to the FastAPI documentation on security, specifically the OAuth2PasswordBearer and JWT setup examples."
+  },
+  {
+    "id": "ticket_004",
+    "question": "CORS issues are blocking my API requests from the frontend.",
+    "resolution": "Add 'fastapi.middleware.cors.CORSMiddleware' to your app and configure it with the allowed origins."
+  },
+  {
+    "id": "ticket_005",
+    "question": "My background tasks are not executing as expected.",
+    "resolution": "Make sure to use 'BackgroundTasks' correctly in your route handlers and check if your tasks are defined properly."
+  },
+  {
+    "id": "ticket_006",
+    "question": "I'm getting validation errors with my Pydantic models.",
+    "resolution": "Review your model fields and ensure that the incoming request data matches the model definitions."
+  },
+  {
+    "id": "ticket_007",
+    "question": "I\u2019m having issues with path parameters in my routes.",
+    "resolution": "Double-check that your path parameters are defined in the route and that you are providing them correctly in the request."
+  },
+  {
+    "id": "ticket_008",
+    "question": "How do I manage database sessions with SQLAlchemy in FastAPI?",
+    "resolution": "Use the 'SessionLocal' instance with dependency injection to manage your database sessions properly."
+  },
+  {
+    "id": "ticket_009",
+    "question": "I'm unable to upload files to my API.",
+    "resolution": "Make sure to use 'File' and 'UploadFile' from FastAPI and check your form enctype is set to 'multipart/form-data'."
+  },
+  {
+    "id": "ticket_010",
+    "question": "My WebSocket connection is not establishing.",
+    "resolution": "Ensure that you are using the correct WebSocket route and that the client is attempting to connect to the right endpoint."
+  },
+  {
+    "id": "ticket_011",
+    "question": "I keep getting 422 errors when trying to create a new user.",
+    "resolution": "Validate the request data against the User model and ensure all required fields are included."
+  },
+  {
+    "id": "ticket_012",
+    "question": "Dependency injection is not resolving my database session.",
+    "resolution": "Check that you have defined your session dependency correctly and that it's being passed to the route as expected."
+  },
+  {
+    "id": "ticket_013",
+    "question": "Can you guide me on implementing JWT authentication?",
+    "resolution": "Follow the FastAPI docs for authentication, specifically the section on JWT and OAuth2PasswordBearer."
+  },
+  {
+    "id": "ticket_014",
+    "question": "CORS settings are not allowing my API to be accessed.",
+    "resolution": "Update your CORS middleware settings to include the necessary origins and methods."
+  },
+  {
+    "id": "ticket_015",
+    "question": "My background tasks aren't running after a request completes.",
+    "resolution": "Ensure that the tasks are being properly added to the BackgroundTasks instance in your route handler."
+  },
+  {
+    "id": "ticket_016",
+    "question": "Pydantic validation is failing on optional fields.",
+    "resolution": "Check if the optional fields in your Pydantic model are defined correctly and that the incoming data matches the expected types."
+  },
+  {
+    "id": "ticket_017",
+    "question": "I'm confused about how to use query parameters in FastAPI.",
+    "resolution": "Review the FastAPI documentation on query parameters and ensure you are defining them in your function signature."
+  },
+  {
+    "id": "ticket_018",
+    "question": "How to prevent SQLAlchemy session leaks?",
+    "resolution": "Always use a context manager or dependency injection to ensure sessions are closed after use."
+  },
+  {
+    "id": "ticket_019",
+    "question": "The file upload is not working; I receive a 400 error.",
+    "resolution": "Ensure your route accepts 'UploadFile' and the correct content type is used in the request."
+  },
+  {
+    "id": "ticket_020",
+    "question": "My WebSocket is throwing a disconnect error.",
+    "resolution": "Check server logs for errors and ensure that the client is correctly handling the WebSocket lifecycle."
+  },
+  {
+    "id": "ticket_021",
+    "question": "I get a 422 error when my data contains special characters.",
+    "resolution": "Ensure that the data is properly URL-encoded before being sent to the server."
+  },
+  {
+    "id": "ticket_022",
+    "question": "I can't seem to inject multiple dependencies into my route.",
+    "resolution": "Make sure each dependency is defined correctly and passed as parameters in the route function."
+  },
+  {
+    "id": "ticket_023",
+    "question": "How do I refresh JWT tokens in FastAPI?",
+    "resolution": "Implement a refresh token endpoint that issues new tokens based on the existing refresh token."
+  },
+  {
+    "id": "ticket_024",
+    "question": "CORS issue when trying to fetch data from my API.",
+    "resolution": "Add the necessary headers and methods to your CORS configuration."
+  },
+  {
+    "id": "ticket_025",
+    "question": "My background tasks are taking too long to complete.",
+    "resolution": "Profile the task logic to identify bottlenecks and consider using a task queue like Celery for long-running tasks."
+  },
+  {
+    "id": "ticket_026",
+    "question": "Validation error with nested Pydantic models.",
+    "resolution": "Make sure the nested models are defined accurately and that the incoming data structure matches."
+  },
+  {
+    "id": "ticket_027",
+    "question": "Path parameters are not being captured correctly.",
+    "resolution": "Verify that your route definitions include the correct path parameter syntax and matches the request."
+  },
+  {
+    "id": "ticket_028",
+    "question": "How do I configure SQLAlchemy with FastAPI?",
+    "resolution": "Follow the FastAPI SQLAlchemy tutorial to set up the database connection and session management."
+  },
+  {
+    "id": "ticket_029",
+    "question": "File uploads fail with an unexpected error.",
+    "resolution": "Check the server logs for detailed error messages and ensure the file size is within the allowed limits."
+  },
+  {
+    "id": "ticket_030",
+    "question": "WebSocket server is not responding.",
+    "resolution": "Ensure the WebSocket server is running and that the client is connecting to the correct endpoint."
+  },
+  {
+    "id": "ticket_031",
+    "question": "Getting 422 errors with my API during testing.",
+    "resolution": "Analyze the test payloads to ensure they conform to the expected schema defined in your Pydantic models."
+  },
+  {
+    "id": "ticket_032",
+    "question": "Can't resolve dependencies for my API endpoints.",
+    "resolution": "Check the order of dependency resolution and ensure they are properly defined in the route handlers."
+  },
+  {
+    "id": "ticket_033",
+    "question": "How to implement logout functionality with JWT?",
+    "resolution": "Invalidate the token on the server side by maintaining a blacklist of revoked tokens."
+  },
+  {
+    "id": "ticket_034",
+    "question": "CORS error when accessing from a different domain.",
+    "resolution": "Make sure your CORS settings include the requesting domain in the allowed origins."
+  },
+  {
+    "id": "ticket_035",
+    "question": "Background tasks are not being executed concurrently.",
+    "resolution": "Ensure that tasks are being executed in an async context or use a worker strategy for concurrency."
+  },
+  {
+    "id": "ticket_036",
+    "question": "Pydantic validation fails on float values.",
+    "resolution": "Confirm that the incoming data is formatted correctly as floats and matches the model definition."
+  },
+  {
+    "id": "ticket_037",
+    "question": "Path and query parameters are causing confusion in my API calls.",
+    "resolution": "Use explicit documentation for your API to clarify the expected parameters and their formats."
+  },
+  {
+    "id": "ticket_038",
+    "question": "SQLAlchemy session is timing out.",
+    "resolution": "Check your database connection settings and increase the timeout settings if necessary."
+  },
+  {
+    "id": "ticket_039",
+    "question": "File uploads are failing with a 413 error.",
+    "resolution": "Increase the maximum request body size in your FastAPI application settings."
+  },
+  {
+    "id": "ticket_040",
+    "question": "WebSocket connection drops unexpectedly.",
+    "resolution": "Implement reconnection logic on the client side to handle unexpected disconnections gracefully."
+  }
+]
